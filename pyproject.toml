@@ -1,0 +1,9 @@
+[project]
+name = "safesure-firewall"
+version = "0.1.0"
+description = "Safe-Sure Firewall starter (monitor + rules + dashboard)"
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 100
+

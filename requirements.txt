@@ -1,0 +1,6 @@
+streamlit
+pandas
+scapy
+pymongo
+python-dotenv
+streamlit-autorefresh
